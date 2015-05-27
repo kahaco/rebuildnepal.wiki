@@ -13,7 +13,7 @@ flux
 
 es6/es2015
 
-Note: You don't have to use es6 if you don't want to. You can just use es5 and commonjs syntax if you it is pissing you off.
+Note: You don't have to use es6 if you don't want to. You can just use es5 and commonjs syntax if it is pissing you off.
 
 [For es6 and React, paid subscription, but pretty handy. Has a pretty good explanation of React-Router which can be a bit confusing at first glance.](https://frontendmasters.com/courses/)
 
