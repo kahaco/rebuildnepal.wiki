@@ -23,4 +23,4 @@ In the code example above Project Store exposes a projects array with ```this.pr
 ```this.bindActions``` simply binds the actions defined in Project Actions class to function inside the Project Store. For e.g If the Project Action class has a action called ```fetchSuccess``` the function automatically bind's the ```fetchSuccess``` action to ```onFetchSuccess``` function of the store.
 
 
-```this.setState({ projects });```. This is equivalent to ```this.projects = projects; \\Array``` but is the recommended way to update store's as they emit change event's which react views listen to, so that they can re-render themselves.
+```this.setState({ projects });```. This is equivalent to ```this.projects = projects; ``` but is the recommended way to update store's as they emit change event's which react views listen to, so that they can re-render themselves.
