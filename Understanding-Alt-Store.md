@@ -1,4 +1,4 @@
-Let's start with a Store, Store can be thought as a central repository of data for you component's/views.:
+Store can be thought as a central repository of data for you component's/views.:
 
 ```
 'use strict';
