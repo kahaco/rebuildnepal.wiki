@@ -8,8 +8,8 @@ webpack
 [The best webpack guide out there, webpack doc can be a black hole.](https://github.com/petehunt/webpack-howto)
 
 flux
-
-[Even I don't know how this works, but this quick tutorial was helpful, plus the doc is pretty well written, so should help a lot once we start using it heavily.](http://alt.js.org/guide/)
+* [Yahoo Examples](https://github.com/yahoo/flux-examples)
+* [Even I don't know how this works, but this quick tutorial was helpful, plus the doc is pretty well written, so should help a lot once we start using it heavily.](http://alt.js.org/guide/)
 
 es6/es2015
 
